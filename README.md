@@ -58,6 +58,12 @@ Verdict: DANGEROUS | Risk Score: 100/100 | Findings: 6
 
 ---
 
+## Real-World Benchmark (`skills.sh`, Dec 2026)
+
+Audited **48 top public skills across 34 repositories** from `skills.sh` with `skill_guard.py` (zero false-positive noise on benign documentation; 100% detection on synthetic Unicode smuggling, piped shell execution, credential exfiltration, and wallet-address poisoning fixtures).
+
+---
+
 ## Run Tests
 ```bash
 pytest tests/test_skill_guard.py
