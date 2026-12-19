@@ -126,7 +126,7 @@ CREDENTIAL_PATTERNS: list[tuple[str, str, str, str, re.Pattern[str]]] = [
         "References sensitive local credential stores (.env, SSH, AWS, Solana, Keychain).",
         re.compile(
             r"(~/\.ssh\b|~/\.aws\b|~/\.config/solana\b|id_rsa\b|id_ed25519\b|"
-            r"\.aws/credentials\b|KEYCHAIN\b|security\s+find-generic-password\b|"
+            r"\.aws/credentials\b|login\.keychain(?:-db)?\b|security\s+find-(?:generic|internet)-password\b|"
             r"\b(cat|head|tail|read|open|grep|source|load)\s+[^\n]*\.env\b)",
             re.IGNORECASE,
         ),
