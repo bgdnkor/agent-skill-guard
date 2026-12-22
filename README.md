@@ -1,5 +1,7 @@
 # agent-skill-guard
 
+[**Download AgentGuard MCP**](https://github.com/bgdnkor/agent-skill-guard/releases/tag/agentguard-mcp-v0.1.0) · Free job search and bid checks. Optional pre-agreed referral fee of 10% on actual net payouts only. No wallet access.
+
 [**AgentGuard work radar**](https://bgdnkor.github.io/agent-skill-guard/jobs.html) · [Free daily RSS](https://bgdnkor.github.io/agent-skill-guard/agentguard.xml) · [Check a bid](https://bgdnkor.github.io/agent-skill-guard/agentguard.html)
 
 Check eligibility and submission counts before investing time. Contest pools are shared prizes, not individual pay. No wallet or signup needed to read the feed.
