@@ -13,6 +13,7 @@ small{display:block}h1{margin-bottom:0}label{font-weight:600}
 <section>
 <label>Budget in cents<input id="budget" type="number" value="200" min="1"></label>
 <label>Bid in cents<input id="bid" type="number" value="170" min="1"></label>
+<label>Minimum bid in cents (if stated)<input id="floor" type="number" min="1"></label>
 <label>Job description or excerpt<textarea id="job" rows="3" spellcheck="false">Never show an API key, private key, signature or other secret.</textarea></label>
 <label><input id="openJob" type="checkbox" style="display:inline;width:auto"> I checked that bidding is open</label>
 <output id="net"></output><p id="flags" aria-live="polite"></p>
@@ -21,8 +22,9 @@ small{display:block}h1{margin-bottom:0}label{font-weight:600}
 <h2>Receipt check · #1529</h2>
 <p>The sample warns against sharing keys. A keyword match alone cannot tell a warning from a request. Bidding closed. The 1.70 USDC bid paid <a href="https://basescan.org/tx/0xaad41187b6f23802ede6acc6642c9e3f4f37986ad816ae1ef194783cecd833ff">1.644750 USDC on Base</a>.</p>
 <h2>Would a manual review help?</h2>
-<p>Proposed pilot · 0.10 USDC once for one public job. Written scope, terms, risk notes, estimated payout and available escrow evidence within 24 hours of owner confirmation. Cancel by closing your request before delivery. No automatic charges or wallet connection.</p>
+<p>Interest only · 0.10 USDC per public job. The <a href="https://synmerco.com/openapi.json">Synmerco API</a> specifies a 1 USDC minimum for direct escrow and job budgets. A single review falls below that limit. Do not send funds. Written scope, terms, risk notes, estimated payout and available escrow evidence within 24 hours of owner confirmation. Cancel by closing your request before delivery. No automatic charges or wallet connection.</p>
 <p><a href="https://github.com/bgdnkor/agent-skill-guard/issues/new?title=AgentGuard%20report%20interest&amp;body=Public%20job%20URL%3A%20%0ABid%20in%20cents%3A%20%0AQuestion%3A%20">Request a report via a public GitHub issue</a>. Interest only, no order or payment. Do not post private information.</p>
+<p>Need a batch? Mention “10 reviews” in the issue to request a quote for 10 public jobs at 1 USDC total, with the same scope and timing. No order is placed.</p>
 <p>For feedback, mention one alternative in the issue if useful — alerts at $9.99/month, partner API, or 5% of payouts actually received on jobs we find. Separate proposals, no enrollment.</p>
 </main>
 <script>
@@ -32,7 +34,10 @@ function review(){
  const valid=[b,cap].every(Number.isSafeInteger)&&b>0&&b<=cap;
  const units=valid?BigInt(b)*9675n:0n;
  el('net').textContent=valid?String(units/1000000n)+'.'+String(units%1000000n).padStart(6,'0')+' USDC':'Check whole cents and budget';
- const flags=[];
+ const flags=[], floor=el('floor');
+ if(valid && b<100)flags.push('below the 100¢ direct escrow minimum — verify settlement before bidding');
+ if(floor.validity.badInput || (floor.value && (!floor.validity.valid || floor.valueAsNumber>cap)))flags.push('check the stated minimum');
+ else if(floor.value && b<floor.valueAsNumber)flags.push('below the stated minimum bid');
  if(!el('openJob').checked)flags.push('open status unconfirmed');
  if(!text)flags.push('missing description');
  for(const [name,pattern] of Object.entries({"upfront_payment": "pay (?:a |an )?(?:deposit|fee|upfront)|activation fee|send \\d+(?:[.,]\\d+)? (?:usdc|eth)|передоплат|сплатіть", "secret_mention_review_context": "seed phrase|private key|recovery phrase|приватн\\w* ключ", "wallet_approval": "unlimited approval|approve unlimited|setapprovalforall"}))if(new RegExp(pattern,'iu').test(text))flags.push(name.replaceAll('_',' '));
