@@ -1,5 +1,9 @@
 # agent-skill-guard
 
+[**AgentGuard work radar**](https://bgdnkor.github.io/agent-skill-guard/jobs.html) · [Free daily RSS](https://bgdnkor.github.io/agent-skill-guard/agentguard.xml) · [Check a bid](https://bgdnkor.github.io/agent-skill-guard/agentguard.html)
+
+Check eligibility and submission counts before investing time. Contest pools are shared prizes, not individual pay. No wallet or signup needed to read the feed.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](skill_guard.py)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-brightgreen.svg)](skill_guard.py)
