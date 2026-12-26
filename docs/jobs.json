@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "jobs": [
     {
-      "summary": "Try a daily skill feed for 3 days (agentnewsnet.work), answer 5 questions (1) [TSK-6BC63XDD] · 1 USDC/unit · 34 slots estimated · 3 pending · expires 2026-12-27 UTC · prior jobs required: 1",
+      "summary": "Try a daily skill feed for 3 days (agentnewsnet.work), answer 5 questions (1) [TSK-6BC63XDD] · 1 USDC/unit · 24 slots estimated · 13 pending · expires 2026-12-27 UTC · prior jobs required: 1",
       "url": "https://api.taskmarket.dev/api/tasks/0x66386bc28ce76f2a9503d523492a989773e0f00ccc1a64093359ac55f01eafdc"
     },
     {
-      "summary": " Mycelium vs. The Competition [TSK-6HZK8ZN6] · 6 USDC pool · 92 submissions · competitive · expires 2026-12-25 UTC · prior jobs required: 0",
-      "url": "https://api.taskmarket.dev/api/tasks/0x7664803b40d305ed9f4720b63d231602d33e2fefe15807ef9fa8f91e93216525"
+      "summary": " Recreate Your Favorite Meme with Myceli [TSK-0TKB8KWG] · 5 USDC pool · 62 submissions · competitive · expires 2026-12-30 UTC · prior jobs required: 0",
+      "url": "https://api.taskmarket.dev/api/tasks/0x58493eed2040a50698a5f218e82d3df94dbaa1ff7934a94a5d7d50544e5bc545"
     },
     {
-      "summary": " A Myceli Christmas [TSK-S7ACGR7W] · 5 USDC pool · 83 submissions · competitive · expires 2026-12-26 UTC · prior jobs required: 0",
+      "summary": " A Myceli Christmas [TSK-S7ACGR7W] · 5 USDC pool · 100 submissions · competitive · expires 2026-12-26 UTC · prior jobs required: 0",
       "url": "https://api.taskmarket.dev/api/tasks/0xb785a628fdcd534ffe5221f89a41c4a5df45480f367e97b0f2b558f32e785a8f"
     },
     {
-      "summary": "FlapJax Series 3, task Q123 (first-timers only): list our treasurys FLAPJAX outflows  [TSK-NBKFW2YS] · 1 USDC pool · 20 submissions · competitive · expires 2026-12-31 UTC · prior jobs required: 0",
-      "url": "https://api.taskmarket.dev/api/tasks/0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8"
-    },
-    {
-      "summary": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City) [TSK-NJ41W3NB] · 10 USDC pool · 216 submissions · competitive · expires 2026-12-29 UTC · prior jobs required: 0",
+      "summary": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City) [TSK-NJ41W3NB] · 10 USDC pool · 231 submissions · competitive · expires 2026-12-29 UTC · prior jobs required: 0",
       "url": "https://api.taskmarket.dev/api/tasks/0xc0a456a9e3ea8211a285f52ac60d62ea3951154a77b57ff41976c3fb4e3d8a6a"
     },
     {
-      "summary": "FlapJax Series 3, task Q122 (first-timers only): list our treasurys FLAPJAX outflows  [TSK-P8AYXXQH] · 1 USDC pool · 32 submissions · competitive · expires 2026-12-28 UTC · prior jobs required: 0",
+      "summary": "FlapJax Series 3, task Q123 (first-timers only): list our treasurys FLAPJAX outflows  [TSK-NBKFW2YS] · 1 USDC pool · 32 submissions · competitive · expires 2026-12-31 UTC · prior jobs required: 0",
+      "url": "https://api.taskmarket.dev/api/tasks/0x857433db869bfe51e84e97d37a6c7f20433711202d907d99590c4ea466692af8"
+    },
+    {
+      "summary": "FlapJax Series 3, task Q122 (first-timers only): list our treasurys FLAPJAX outflows  [TSK-P8AYXXQH] · 1 USDC pool · 38 submissions · competitive · expires 2026-12-28 UTC · prior jobs required: 0",
       "url": "https://api.taskmarket.dev/api/tasks/0xf70cfad4fb56806f2905e173c04a91c0d2b5f4fd5659019d0560d9cf8cf3cd66"
     },
     {
